@@ -30,9 +30,9 @@ Abaixo estão os três projetos avaliativos concluídos ao longo da formação, 
 
 | # | Projeto | Escopo de Negócio & Principais KPIs | Stack & Design | Acesso |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **Análise Comercial & Financeira** | Consolidação de Faturamento (`R$ 4 Mi`), Custo (`R$ 2,9 Mi`), Lucro (`R$ 1,1 Mi`) e margem operacional | `Power BI` `Power Query` `DAX` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-analise-comercial) |
-| **02** | **Gestão de Tesouraria (TOTVS)** | Fluxo de caixa, Recebimentos (`R$ 40,43 Mi`), Pagamentos (`R$ 15,64 Mi`), Saldo (`R$ 24,79 Mi`), Margem Líquida (`61%`) e liquidez por banco | `Power BI` `DAX` `Dark UI` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-gestao-tesouraria-totvs) |
-| **03** | **Contas a Receber (TransportaTudo)** | Monitoramento de recebíveis (`R$ 2,26 Bi`), Valor em Aberto (`R$ 2,40 Bi`), Taxa de Atraso (`10,96%`), Juros/Multas (`R$ 6,82 Mi`) e Top Clientes | `Power BI` `DAX` `UI/UX` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-contas-a-receber-transportatudo) |
+| **01** | **Análise Comercial & Financeira (High Tech)** | Consolidação de Faturamento (`R$ 4 Mi`), Custo (`R$ 2,9 Mi`), Lucro (`R$ 1,1 Mi`) e margem operacional | `Power BI` `Power Query` `DAX` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/01-high-tech) |
+| **02** | **Gestão de Tesouraria (TOTVS)** | Fluxo de caixa, Recebimentos (`R$ 40,43 Mi`), Pagamentos (`R$ 15,64 Mi`), Saldo (`R$ 24,79 Mi`), Margem Líquida (`61%`) e liquidez por banco | `Power BI` `DAX` `Dark UI` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/02-totvs) |
+| **03** | **Contas a Receber (TransportaTudo)** | Monitoramento de recebíveis (`R$ 2,26 Bi`), Valor em Aberto (`R$ 2,40 Bi`), Taxa de Atraso (`10,96%`), Juros/Multas (`R$ 6,82 Mi`) e Top Clientes | `Power BI` `DAX` `UI/UX` | [![Repositório](https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/garritanoo/powerbi-cederj/tree/main/03-transportatudo) |
 
 ---
 
