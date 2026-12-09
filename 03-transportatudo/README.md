@@ -45,6 +45,15 @@ O painel foi dividido em três camadas de leitura executiva:
 - **Ticket Médio de Recebimento:** `R$ 118,27 Mil`.
 - **Total de Juros e Multas:** `R$ 6,82 Mi` (encargos financeiros gerados por atrasos).
 
+### 📊 Principais Medidas
+```dax
+_TotalJurosEmultas = SUMX(Base_Recebimento, Base_Recebimento[ValorJuros] + Base_Recebimento[ValorMulta])
+
+_PercRecbimentosEmAtraso = DIVIDE([_ContRecebimentosEmAtraso], [_ContTotalDiasAtraso])
+
+_ContRecebimentosEmAtraso = CALCULATE(COUNT(Base_Recebimento[DiasAtraso]),Base_Recebimento[DiasAtraso]>0)
+```
+
 ---
 
 ## 4. Principais Insights de Negócio
@@ -71,3 +80,5 @@ O painel consolida os principais indicadores de **Contas a Receber** e **Perform
 **Evoluções futuras:**
 - Criação de matriz de *Aging List* (faixas de vencimento: 1–15 dias, 16–30 dias, 31–60 dias e +60 dias) sobre os **R$ 2,40 Bi** em aberto.
 - Implementação de navegação funcional para as abas laterais (*Vendas, Entrega e Clientes*).
+
+> _Neste projeto eu não possuo o arquivo com os dados originais, pois o arquivo pbix já continham as tabelas necessárias._
