@@ -21,6 +21,18 @@ O desafio deste projeto — desenvolvido como avaliação prática no curso de P
 - **Tratamento de Dados (Power Query):** Limpeza e tipagem das movimentações financeiras de recebimentos, pagamentos, instituições bancárias e instrumentos financeiros.
 - **Modelagem & Medidas (DAX):** Criação de métricas dinâmicas para apuração do saldo financeiro líquido, margem percentual e variação acumulada mensal (*Waterfall*).
 
+### 🎨 Identidade Visual & Paleta de Cores
+
+A interface foi projetada em modo escuro (*Dark UI*) seguindo o branding institucional da **TOTVS**, aplicando princípios de contraste e hierarquia visual para destacar indicadores críticos sem gerar fadiga visual:
+
+| Cor | Hexadecimal | Aplicação no Dashboard |
+| :--- | :--- | :--- |
+| ![#051923](https://img.shields.io/badge/-%23051923-051923?style=for-the-badge) | `#051923` | Fundo principal do canvas e menu lateral |
+| ![#0A2233](https://img.shields.io/badge/-%230A2233-0A2233?style=for-the-badge) | `#0A2233` | Contêineres dos cartões e gráficos |
+| ![#00D1FF](https://img.shields.io/badge/-%2300D1FF-00D1FF?style=for-the-badge) | `#00D1FF` | KPIs principais, ícones e destaques positivos |
+| ![#8C57FC](https://img.shields.io/badge/-%238C57FC-8C57FC?style=for-the-badge) | `#8C57FC` | Categorias secundárias e botão de seção ativa |
+| ![#FFFFFF](https://img.shields.io/badge/-%23FFFFFF-FFFFFF?style=for-the-badge) | `#FFFFFF` | Tipografia principal e rótulos de leitura |
+
 ---
 
 ## 3. Estratégia da Solução e Principais KPIs (DAX)
@@ -39,6 +51,13 @@ O painel **Financeiro — Gestão de Tesouraria** foi estruturado para responder
 3. **Evolução Mensal do Saldo (Gráfico de Cascata / Waterfall):** Acompanhamento mês a mês (*janeiro a dezembro*) dos incrementos e reduções no saldo financeiro acumulado.
 4. **Segmentadores Dinâmicos:** Três filtros superiores permitindo recortes instantâneos da operação, respectivamente, `Estado`, `Mês` e `Instituição`.
 
+### ➡️ Principais Medidas
+
+```dax
+_Recebimento = CALCULATE(SUM(db_tesouraria[Valor da Movimentacao]),db_tesouraria[Tipo]="Recebimento")
+
+_Pagamentos = -CALCULATE(SUM(db_tesouraria[Valor da Movimentacao]),db_tesouraria[Tipo] = "Pagamento")
+```
 ---
 
 ## 4. Principais Insights de Negócio
@@ -54,7 +73,7 @@ O painel **Financeiro — Gestão de Tesouraria** foi estruturado para responder
 
 Dashboard interativo publicado no **Power BI Service** com tela de fundo personalizada:
 
-👉 [![Acessar Dashboard](https://img.shields.io/badge/DASHBOARD_ONLINE-POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiYTgxYTMwMzktNjQ5Yy00ZjMzLTkyMDAtZWI2ZGZiZDVjZjZkIiwidCI6ImM5YjcyYjJhLTBiMzQtNDQyNS1iOWM3LWMyNDU5ZWMwMTUxZiJ9)
+[![Acessar Dashboard](https://img.shields.io/badge/DASHBOARD_ONLINE-POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiYTgxYTMwMzktNjQ5Yy00ZjMzLTkyMDAtZWI2ZGZiZDVjZjZkIiwidCI6ImM5YjcyYjJhLTBiMzQtNDQyNS1iOWM3LWMyNDU5ZWMwMTUxZiJ9)
 
 ---
 
