@@ -1,6 +1,6 @@
 # Projeto: Análise Comercial & Performance Financeira — Power BI
 
-![Preview do Dashboard](imagens/dashboard-high-tech.jpeg)
+![Preview do Dashboard](imagens/dashboard-high-tech.png)
 ![Power BI](https://img.shields.io/badge/Power_BI-181717?style=for-the-badge&logo=powerbi&logoColor=F2C811)
 ![Power Query](https://img.shields.io/badge/Power_Query_(ETL)-181717?style=for-the-badge&logo=microsoftexcel&logoColor=217346)
 ![DAX](https://img.shields.io/badge/DAX-181717?style=for-the-badge&logo=microsoft&logoColor=00A4EF)
@@ -15,12 +15,22 @@ O objetivo deste projeto — desenvolvido como avaliação prática no curso de 
 
 ---
 
-## 2. Premissas, ETL e Modelagem de Dados
+## 2. Premissas, ETL, Modelagem de Dados e Arquitetura Visual (UI/UX)
 
 - **Extração e Limpeza (Power Query):** Padronização de tipos de dados, tratamento de valores nulos/inconsistentes, remoção de colunas desnecessárias e criação de colunas calculadas para granularidade temporal.
 - **Modelagem Dimensional (Star Schema):** Estruturação das tabelas em modelo estrela (Fato Vendas conectada às dimensões de Calendário, Produtos, Clientes/Regiões) para garantir performance nas consultas e integridade nos filtros.
-- **Identidade Visual (UI/UX):** Aplicação de layout limpo com hierarquia visual definida e paleta de cores personalizada (`#3A2073`, `#8C57FC`, `#B997FF` sobre fundo claro `#FFFFFF`) para facilitar a leitura executiva.
 
+### 🎨 Identidade Visual & Paleta de Cores
+
+A interface foi projetada em modo claro (*Light UI*) com foco em alto contraste, clareza tipográfica e destaque progressivo em tons de roxo para orientar a leitura executiva de receita, custos e rentabilidade:
+
+| Cor | Hexadecimal | Aplicação no Dashboard |
+| :--- | :--- | :--- |
+| ![#FFFFFF](https://img.shields.io/badge/-%23FFFFFF-FFFFFF?style=for-the-badge) | `#FFFFFF` | Fundo principal do canvas e contêineres limpos |
+| ![#3A2073](https://img.shields.io/badge/-%233A2073-3A2073?style=for-the-badge) | `#3A2073` | Cabeçalhos, KPIs principais e barras de maior peso |
+| ![#8C57FC](https://img.shields.io/badge/-%238C57FC-8C57FC?style=for-the-badge) | `#8C57FC` | Séries secundárias, ícones e elementos interativos |
+| ![#B997FF](https://img.shields.io/badge/-%23B997FF-B997FF?style=for-the-badge) | `#B997FF` | Destaques suaves, bordas e categorias comparativas |
+| ![#1E1E2F](https://img.shields.io/badge/-%231E1E2F-1E1E2F?style=for-the-badge) | `#1E1E2F` | Tipografia de leitura e rótulos de dados |
 ---
 
 ## 3. Estratégia da Solução e Principais KPIs (DAX)
