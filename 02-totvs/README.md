@@ -56,7 +56,7 @@ O painel **Financeiro — Gestão de Tesouraria** foi estruturado para responder
 ```dax
 _Recebimento = CALCULATE(SUM(db_tesouraria[Valor da Movimentacao]),db_tesouraria[Tipo]="Recebimento")
 
-_Pagamentos = -CALCULATE(SUM(db_tesouraria[Valor da Movimentacao]),db_tesouraria[Tipo] = "Pagamento")
+_Pagamentos = -CALCULATE(SUM(db_tesouraria[Valor da Movimentacao]),db_tesouraria[Tipo]="Pagamento")
 ```
 ---
 
