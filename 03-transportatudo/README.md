@@ -22,6 +22,18 @@ O objetivo deste projeto — desenvolvido como avaliação final do curso de Pow
 - **Identidade Visual & Canvas Customizado:** Criação de tela de fundo personalizada alinhada à identidade da **TransportaTudo** (azul-marinho corporativo combinado com laranja de destaque para alertas de atraso), incluindo menu lateral de navegação (*Visão Geral, Vendas, Entrega, Clientes e Configurações*) e hierarquia clara entre KPIs primários, gráficos centrais e faixa de monitoramento operacional.
 - **Cálculos Dinâmicos (DAX):** Desenvolvimento de medidas para apuração de valores recebidos, saldo em aberto, taxa percentual de atraso, média de dias em atraso, ticket médio e encargos (juros e multas).
 
+### 🎨 Identidade Visual & Paleta de Cores
+
+A interface combina um cabeçalho e menu institucional em azul-marinho profundo com área analítica clara e alertas em laranja vibrante, guiando a atenção do gestor imediatamente para os indicadores de risco e atraso:
+
+| Cor | Hexadecimal | Aplicação no Dashboard |
+| :--- | :--- | :--- |
+| ![#0B2545](https://img.shields.io/badge/-%230B2545-0B2545?style=for-the-badge) | `#0B2545` | Cabeçalho, menu lateral e cartão de Recebimentos |
+| ![#FF8C00](https://img.shields.io/badge/-%23FF8C00-FF8C00?style=for-the-badge) | `#FF8C00` | Alertas críticos (% de Atraso) e fatia de inadimplência |
+| ![#F4F6F9](https://img.shields.io/badge/-%23F4F6F9-F4F6F9?style=for-the-badge) | `#F4F6F9` | Fundo da área analítica e cartões de monitoramento |
+| ![#2B59C3](https://img.shields.io/badge/-%232B59C3-2B59C3?style=for-the-badge) | `#2B59C3` | Botão ativo do menu, gráficos de evolução e indicadores |
+| ![#FFFFFF](https://img.shields.io/badge/-%23FFFFFF-FFFFFF?style=for-the-badge) | `#FFFFFF` | Contêineres dos gráficos centrais e texto sobre fundo escuro |
+
 ---
 
 ## 3. Estratégia da Solução e Principais KPIs (DAX)
@@ -80,5 +92,6 @@ O painel consolida os principais indicadores de **Contas a Receber** e **Perform
 **Evoluções futuras:**
 - Criação de matriz de *Aging List* (faixas de vencimento: 1–15 dias, 16–30 dias, 31–60 dias e +60 dias) sobre os **R$ 2,40 Bi** em aberto.
 - Implementação de navegação funcional para as abas laterais (*Vendas, Entrega e Clientes*).
+  
 
-> _Neste projeto eu não possuo o arquivo com os dados originais, pois o arquivo pbix já continham as tabelas necessárias._
+> _Neste projeto os dados originais não foram disponibilozados, pois o arquivo pbix já continha as tabelas necessárias._
