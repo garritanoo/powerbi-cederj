@@ -62,7 +62,7 @@ As métricas foram desenvolvidas utilizando **DAX (Data Analysis Expressions)** 
 
 Dashboard interativo publicado no **Power BI Service**:
 
-👉 [![Acessar Dashboard](https://img.shields.io/badge/DASHBOARD_ONLINE-POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiM2JmYWE0ZTItNjg3YS00NmVjLWE0MWQtZjIxODE3MDlkYzMwIiwidCI6ImM5YjcyYjJhLTBiMzQtNDQyNS1iOWM3LWMyNDU5ZWMwMTUxZiJ9)
+[![Acessar Dashboard](https://img.shields.io/badge/DASHBOARD_ONLINE-POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiM2JmYWE0ZTItNjg3YS00NmVjLWE0MWQtZjIxODE3MDlkYzMwIiwidCI6ImM5YjcyYjJhLTBiMzQtNDQyNS1iOWM3LWMyNDU5ZWMwMTUxZiJ9)
 
 ---
 
